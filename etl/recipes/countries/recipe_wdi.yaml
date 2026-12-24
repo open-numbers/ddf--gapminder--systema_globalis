@@ -26,7 +26,7 @@ ingredients:
       - dt_dod_dect_cd
       - dt_dod_dect_gn_zs
       - dt_dod_pvlx_gn_zs
-      - dt_oda_odat_gi_zs
+      - dt_oda_odat_gn_zs
       - dt_oda_odat_kd
       - dt_oda_odat_pc_zs
       - dt_tds_dect_ex_zs
